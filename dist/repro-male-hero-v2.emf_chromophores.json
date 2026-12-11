@@ -1,0 +1,38 @@
+{
+  "schema": "humancentrichealth.emf-chromophore-fit/v4",
+  "slug": "prostate_seminal",
+  "tissue_profile": "developmental",
+  "surface_rgba_textures_stored": 0,
+  "emf_field_kind": "0x0100",
+  "spectral_domain_nm": [
+    380.0,
+    780.0
+  ],
+  "observed_d65_reference_stats": {
+    "mean_srgb_for_jakob_uplift_only": [
+      0.6413,
+      0.5007,
+      0.4229
+    ],
+    "p10_srgb": [
+      0.3922,
+      0.2588,
+      0.1961
+    ],
+    "p90_srgb": [
+      0.8471,
+      0.7294,
+      0.651
+    ]
+  },
+  "chromophore_volume_fractions": {
+    "oxyhemoglobin_fraction": 0.296,
+    "deoxyhemoglobin_fraction": 0.0579,
+    "bilirubin_biliverdin_fraction": 0.0,
+    "hydroxyapatite_mineral_fraction": 0.0496,
+    "melanin_lipofuscin_fraction": 0.1256,
+    "water_collagen_scattering_fraction": 0.4643
+  },
+  "optical_ior": 1.385,
+  "subsurface_mean_free_path_mm": 2.4
+}

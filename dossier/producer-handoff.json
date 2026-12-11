@@ -1,0 +1,768 @@
+{
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "assetId": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2:r2",
+  "job": "REPRO-MALE",
+  "producer": "w74-p7-repro-male-testes-epididymis-prostate",
+  "memberKey": "outputs/male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2.10d",
+  "sourceMemberKey": "outputs/male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2.10d",
+  "indexedFiles": {
+    "leaf": {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/export/male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2.10d",
+      "sha256": "83f758b3298dfc7eb8af1faf552dbc33369474d1c1f18850304716fb1f977350",
+      "bytes": 1411840
+    },
+    "field": {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/export/male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2.sdfb",
+      "sha256": "e3766f2120fa75e0ab6aad9caf84996164d52fc035133cde8c02fcd051ca0457",
+      "bytes": 369856
+    },
+    "bundle": {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2.hmc",
+      "sha256": "b4923c0ce2a026bede7b8a5e923c974cf62cedc0e3b79dcbb94016924273bcbf",
+      "bytes": 15657022
+    },
+    "elementVault": {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/element.q42",
+      "sha256": "e5e52347574300e600f43299f4ff3a95312deac0fa121a091a935a7a67e450d5",
+      "bytes": 11225
+    },
+    "structureVault": {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2.q42",
+      "sha256": "9b98076045e58556241e29d37b97110da4975ef39e252388e9d077373ddeb842",
+      "bytes": 11225
+    }
+  },
+  "hmc": {
+    "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2.hmc",
+    "sha256": "b4923c0ce2a026bede7b8a5e923c974cf62cedc0e3b79dcbb94016924273bcbf",
+    "bytes": 15657022
+  },
+  "strictHmc": {
+    "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/strict/male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2.hmc",
+    "sha256": "b4923c0ce2a026bede7b8a5e923c974cf62cedc0e3b79dcbb94016924273bcbf",
+    "bytes": 15657022
+  },
+  "reopenMatch": true,
+  "reviewedScope": [
+    "Representative male reproductive chart with bilateral solid testes and paired epididymis, ascending/ampullary vasa, seminal vesicular ducts, separate ejaculatory ostia and a shared prostatic urethra. Prostatic tissue, registered regional zones and paired bulbourethral glands remain intact."
+  ],
+  "openScope": [
+    "Microscopic testicular ducts, complete histologic and physiologic zonation, seminal secretory arborization, vascular perfusion, excretory flow, clinical calibration and live visitor acceptance remain open. The superior vesicular and epididymal starting rims are finite dissection bounds."
+  ],
+  "primary10D": {
+    "sha256": "83f758b3298dfc7eb8af1faf552dbc33369474d1c1f18850304716fb1f977350",
+    "archetype_entity_id": "226b7fb52be8a902700fd22bc0772d09",
+    "bytes": 1411840,
+    "typed": {
+      "0x304": 1,
+      "0x305": 4,
+      "0x306": 1,
+      "0x307": 1
+    },
+    "section_types": {
+      "0x01": 1013800,
+      "0x07": 154,
+      "0x08": 24778,
+      "0x0f": 448,
+      "0x10": 2336,
+      "0x12": 64,
+      "0x18": 369856
+    },
+    "has_sdfb": true,
+    "has_holo": true,
+    "has_cbld": true,
+    "has_aref": false,
+    "has_iovr": false,
+    "has_inst": false,
+    "has_skl2": true,
+    "holo_magic": "HOLO",
+    "sdfb_magic": "SDFB",
+    "cbld_magic": "CBLD",
+    "inline_mesh": true,
+    "mesh_vertex_count": 101376,
+    "mesh_triangle_count": 33792
+  },
+  "cavityIriGate": {
+    "passConfirmed": true,
+    "targets": {
+      "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2:r2#prostatic-ejaculatory-seminal-urogenital-lumen": {
+        "member": "outputs/sections/axial-zonal-prostate-verumontanum-distal-urethral-cross-section.json",
+        "descriptor": {
+          "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/repair-native/sections/export/sections/axial-zonal-prostate-verumontanum-distal-urethral-cross-section.json",
+          "sha256": "18189e2e1deb282182b30cf920d85ccb5230da9b58b05044e7599b108390a9dd",
+          "bytes": 1366
+        },
+        "source": {
+          "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/repair-native/prostate/export/prostate.10d",
+          "sha256": "a2488f14441b63faaa5cefe8908b95b3ccd537df8a154366bdf785acec665c13",
+          "bytes": 539904
+        },
+        "field": {
+          "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/repair-native/prostate/export/prostate.sdfb",
+          "sha256": "454063970d850a07caa6efe5fc588e2999fef9fad7e7ea577ec867f3f5f608c0",
+          "bytes": 444736
+        },
+        "sourceMember": "outputs/registered-sources/prostate.10d",
+        "plane": [
+          0,
+          1,
+          0,
+          0.01
+        ],
+        "nativeWallTriangles": 25102,
+        "genuineLumenTriangles": 1114,
+        "offTargetRendererCaps": 0,
+        "meshEnclosedPlanarOpening": {
+          "centroidM": [
+            1.566691808409007e-07,
+            -0.01,
+            0.004200019041532798
+          ],
+          "areaMm2": 32.74194672705
+        },
+        "registeredPrimaryOpening": {
+          "centroidM": [
+            9.522362072849006e-08,
+            -0.01,
+            0.004199976173771373
+          ],
+          "areaMm2": 32.7405863972
+        },
+        "nativeFieldCap": {
+          "areaM2": 3.2589480650755277e-05,
+          "centroidM": [
+            5.588473418259275e-07,
+            -0.01000000000000006,
+            0.00420206795415554
+          ],
+          "triangles": 1114
+        },
+        "scope": "A single true bounded transverse cap. The lumen opens along the route in depth."
+      },
+      "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2:r2#epididymal-vas-deferens-spermatic-duct-lumen": {
+        "member": "outputs/sections/coronal-testes-epididymis-seminal-vesicles-transverse-left-vas.json",
+        "descriptor": {
+          "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/repair-native/sections/export/sections/coronal-testes-epididymis-seminal-vesicles-transverse-left-vas.json",
+          "sha256": "193d9974c135ac22e473cacf47c0a52816c4ff21e80e25ee450a203eb060c600",
+          "bytes": 1357
+        },
+        "source": {
+          "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/repair-native/vas/export/vas.10d",
+          "sha256": "3d88426f3e2f0c00ea7120072bd77aabf3f7df897650c3ddfa39b90c0420c9de",
+          "bytes": 217408
+        },
+        "field": {
+          "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/repair-native/vas/export/vas.sdfb",
+          "sha256": "83434a33f47a9044bf5383b677b85b2d97de7d95c967d21ce2479ef7aa179b45",
+          "bytes": 190144
+        },
+        "sourceMember": "outputs/registered-sources/vas.10d",
+        "plane": [
+          0,
+          1,
+          0,
+          0.05
+        ],
+        "nativeWallTriangles": 1314,
+        "genuineLumenTriangles": 448,
+        "offTargetRendererCaps": 0,
+        "meshEnclosedPlanarOpening": {
+          "centroidM": [
+            0.04519984004023626,
+            -0.05,
+            -0.0047997632768681815
+          ],
+          "areaMm2": 6.9169336694500005
+        },
+        "registeredPrimaryOpening": {
+          "centroidM": [
+            0.045199926339470016,
+            -0.05,
+            -0.004799764778879211
+          ],
+          "areaMm2": 6.916917569100001
+        },
+        "nativeFieldCap": {
+          "areaM2": 6.828373678827873e-06,
+          "centroidM": [
+            0.04519950449904816,
+            -0.05000000000000005,
+            -0.004799502188120915
+          ],
+          "triangles": 448
+        },
+        "scope": "A single true bounded transverse cap. The lumen opens along the route in depth."
+      }
+    },
+    "rig": [
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2:r2#male-urogenital-rig",
+        "slot": 0,
+        "parentSlot": 65535
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2:r2#prostate",
+        "slot": 1,
+        "parentSlot": 0
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2:r2#prostatic-urethra",
+        "slot": 2,
+        "parentSlot": 1
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2:r2#verumontanum",
+        "slot": 3,
+        "parentSlot": 2
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2:r2#bulbourethral-gland-left",
+        "slot": 4,
+        "parentSlot": 0
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2:r2#bulbourethral-gland-right",
+        "slot": 5,
+        "parentSlot": 0
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2:r2#peripheral-zone",
+        "slot": 6,
+        "parentSlot": 1
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2:r2#central-zone-left",
+        "slot": 7,
+        "parentSlot": 1
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2:r2#central-zone-right",
+        "slot": 8,
+        "parentSlot": 1
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2:r2#transition-zone-left",
+        "slot": 9,
+        "parentSlot": 1
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2:r2#transition-zone-right",
+        "slot": 10,
+        "parentSlot": 1
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2:r2#anterior-fibromuscular-stroma",
+        "slot": 11,
+        "parentSlot": 1
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2:r2#testis-left",
+        "slot": 12,
+        "parentSlot": 0
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2:r2#tunica-albuginea-left",
+        "slot": 13,
+        "parentSlot": 0
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2:r2#mediastinum-testis-left",
+        "slot": 14,
+        "parentSlot": 0
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2:r2#epididymis-head-left",
+        "slot": 15,
+        "parentSlot": 0
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2:r2#epididymis-body-left",
+        "slot": 16,
+        "parentSlot": 0
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2:r2#epididymis-tail-left",
+        "slot": 17,
+        "parentSlot": 0
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2:r2#ascending-vas-left",
+        "slot": 18,
+        "parentSlot": 0
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2:r2#ampullary-vas-left",
+        "slot": 19,
+        "parentSlot": 0
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2:r2#seminal-vesicle-left",
+        "slot": 20,
+        "parentSlot": 0
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2:r2#ejaculatory-duct-left",
+        "slot": 21,
+        "parentSlot": 0
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2:r2#verumontanum-ostium-left",
+        "slot": 22,
+        "parentSlot": 0
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2:r2#testis-right",
+        "slot": 23,
+        "parentSlot": 0
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2:r2#tunica-albuginea-right",
+        "slot": 24,
+        "parentSlot": 0
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2:r2#mediastinum-testis-right",
+        "slot": 25,
+        "parentSlot": 0
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2:r2#epididymis-head-right",
+        "slot": 26,
+        "parentSlot": 0
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2:r2#epididymis-body-right",
+        "slot": 27,
+        "parentSlot": 0
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2:r2#epididymis-tail-right",
+        "slot": 28,
+        "parentSlot": 0
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2:r2#ascending-vas-right",
+        "slot": 29,
+        "parentSlot": 0
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2:r2#ampullary-vas-right",
+        "slot": 30,
+        "parentSlot": 0
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2:r2#seminal-vesicle-right",
+        "slot": 31,
+        "parentSlot": 0
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2:r2#ejaculatory-duct-right",
+        "slot": 32,
+        "parentSlot": 0
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2:r2#verumontanum-ostium-right",
+        "slot": 33,
+        "parentSlot": 0
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2:r2#prostatic-ejaculatory-seminal-urogenital-lumen",
+        "slot": 34,
+        "parentSlot": 1
+      },
+      {
+        "iri": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2:r2#epididymal-vas-deferens-spermatic-duct-lumen",
+        "slot": 35,
+        "parentSlot": 0
+      }
+    ]
+  },
+  "exactPlaneReviews": {
+    "midsagittal-prostatic-urethra-ejaculatory-duct": {
+      "member": "outputs/diagnostics/midsagittal-prostatic-urethra-ejaculatory-duct.json",
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/repair-native/sections/export/diagnostics/midsagittal-prostatic-urethra-ejaculatory-duct.json",
+        "sha256": "adb6276b828ba2b31457b595583994a4d671f11301b863fff05f164b6673e915",
+        "bytes": 1011
+      },
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/repair-native/diagnostic/export/diagnostic.10d",
+        "sha256": "eedc3ca11e537d36ae6f3f67b4859bd78929777e532b79612a677e43205f6830",
+        "bytes": 1268352
+      },
+      "plane": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "wallTriangles": 2732,
+      "unassignedPositiveTriangles": 0
+    },
+    "coronal-testes-epididymis-seminal-vesicles": {
+      "member": "outputs/diagnostics/coronal-testes-epididymis-seminal-vesicles.json",
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/repair-native/sections/export/diagnostics/coronal-testes-epididymis-seminal-vesicles.json",
+        "sha256": "c4b0d4ea0a3e9974e7bd64d680078e8cb6ff895bf71c8a6b290372751335a942",
+        "bytes": 1347
+      },
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/repair-native/diagnostic/export/diagnostic.10d",
+        "sha256": "eedc3ca11e537d36ae6f3f67b4859bd78929777e532b79612a677e43205f6830",
+        "bytes": 1268352
+      },
+      "plane": [
+        0,
+        0,
+        1,
+        0.006
+      ],
+      "wallTriangles": 2924,
+      "unassignedPositiveTriangles": 54
+    },
+    "axial-zonal-prostate-verumontanum": {
+      "member": "outputs/diagnostics/axial-zonal-prostate-verumontanum.json",
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/repair-native/sections/export/diagnostics/axial-zonal-prostate-verumontanum.json",
+        "sha256": "3c3da0094919dbc6f034ae277230642fa1b9b02022811452f01dd5521ced90d5",
+        "bytes": 1350
+      },
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/repair-native/diagnostic/export/diagnostic.10d",
+        "sha256": "eedc3ca11e537d36ae6f3f67b4859bd78929777e532b79612a677e43205f6830",
+        "bytes": 1268352
+      },
+      "plane": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "wallTriangles": 4928,
+      "unassignedPositiveTriangles": 116
+    }
+  },
+  "morphologyCompanions": {
+    "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2:r2#prostatic-ejaculatory-seminal-urogenital-lumen": {
+      "member": "outputs/sections/axial-zonal-prostate-verumontanum-distal-urethral-cross-section.json",
+      "plane": [
+        0,
+        1,
+        0,
+        0.01
+      ],
+      "rule": "9a / 9d",
+      "reason": "The exact longitudinal anatomy view covers multiple ducts. A registered transverse plane isolates the measured native conduit."
+    },
+    "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2:r2#epididymal-vas-deferens-spermatic-duct-lumen": {
+      "member": "outputs/sections/coronal-testes-epididymis-seminal-vesicles-transverse-left-vas.json",
+      "plane": [
+        0,
+        1,
+        0,
+        0.05
+      ],
+      "rule": "9a / 9d",
+      "reason": "The exact longitudinal anatomy view covers multiple ducts. A registered transverse plane isolates the measured native conduit."
+    }
+  },
+  "artifacts": [
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/export/male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2.10d",
+      "sha256": "83f758b3298dfc7eb8af1faf552dbc33369474d1c1f18850304716fb1f977350",
+      "bytes": 1411840
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/export/male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2.sdfb",
+      "sha256": "e3766f2120fa75e0ab6aad9caf84996164d52fc035133cde8c02fcd051ca0457",
+      "bytes": 369856
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2.hmc",
+      "sha256": "b4923c0ce2a026bede7b8a5e923c974cf62cedc0e3b79dcbb94016924273bcbf",
+      "bytes": 15657022
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/element.q42",
+      "sha256": "e5e52347574300e600f43299f4ff3a95312deac0fa121a091a935a7a67e450d5",
+      "bytes": 11225
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2.q42",
+      "sha256": "9b98076045e58556241e29d37b97110da4975ef39e252388e9d077373ddeb842",
+      "bytes": 11225
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/strict/male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2.hmc",
+      "sha256": "b4923c0ce2a026bede7b8a5e923c974cf62cedc0e3b79dcbb94016924273bcbf",
+      "bytes": 15657022
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/preview/front-view-assumed.png",
+      "sha256": "2a168ced023be61598716250a034f97293c8d3a17f7f05dfc312f97846a63a88",
+      "bytes": 265507
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/preview/side-view-assumed.png",
+      "sha256": "72b40ff11f1dd38ff2ed886815997670f4df917a9bf6f73a0754fef960fcef66",
+      "bytes": 206965
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/preview/three-quarter-view-assumed.png",
+      "sha256": "43bdbfd184a2417989d3dc57f453c83220404bbaad6925f1ef6f18714997b6c3",
+      "bytes": 300888
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/native-geometry-readback.json",
+      "sha256": "18481e6707f7c0c596e0fc914bbbbe0d9d9b3cfd896a47c95aa478167ea74160",
+      "bytes": 41803
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/semantic-readback.json",
+      "sha256": "997f5c66f5948047597d43ea09414d5ba9047031c157c92007d06bbee0d09715",
+      "bytes": 45568
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/native-model-validation.json",
+      "sha256": "68e223558d45191f64f1a8206c90e6c329f16c3a66f7633ce53e9c3c9a11f9cd",
+      "bytes": 7711
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/native-output-verification.log",
+      "sha256": "5caa5494b53acdc2f76b8fb63da93235dba62fde6515348347fe1bd4fe8ce1a7",
+      "bytes": 3584
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/native-strict.log",
+      "sha256": "1045ec1960c8c135dc8a5be946826137eaead67c4f6632db018bac042666b5c0",
+      "bytes": 445
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/model-parameter-ledger.json",
+      "sha256": "406aec79eb98a8904e578095228accbb3aadb63dbc6e07b978e3e19d6e656312",
+      "bytes": 1117
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/selection.json",
+      "sha256": "64c5e4767e10fa560849527da4b2278335e4a64805c0b07d8e7dea6addc116fe",
+      "bytes": 5840
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/source.vibe",
+      "sha256": "dce3b098bf6e44ade98f0d4a1a63ed1d35baf18113689bca42020b245450c992",
+      "bytes": 3462
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/preview/review-receipt.json",
+      "sha256": "13951c707aae6d5cd2057ce5a00b1f14afba5326abf777c12c795b280b977c6f",
+      "bytes": 3804
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/repair-native-qa/triangle-crossings.json",
+      "sha256": "6f3e643fcc8872e1abed69ce87c7b8f284229cfeb9a4065c4d1157a96317fd34",
+      "bytes": 375
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/regional-preflight-readback.json",
+      "sha256": "d9edd7fb98ea845b03b07c6b224300e4810f719aa58e538c6b90f7717becfb40",
+      "bytes": 25723
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/export/authoring/author.py",
+      "sha256": "d0dacf1372f8f4f0bedda31eb6750cbed908710f83b85fd666e7a4defe64fad7",
+      "bytes": 17331
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/export/authoring/diagnostic.vibe",
+      "sha256": "d48b8af03d5f4084589c3346b80c4acebbacbd66144bf97d2396127e684d7fa5",
+      "bytes": 686625
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/export/authoring/finish.py",
+      "sha256": "6c459e3da45caa93529700ca01456e8210f516625304f113ca1011ac2e56d8f9",
+      "bytes": 22624
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/export/authoring/junction-left.vibe",
+      "sha256": "bd32e1be77502822460e0cf04d3b16d6f6651e00f494f565476a1c3fc6b06945",
+      "bytes": 68277
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/export/authoring/junction-right.vibe",
+      "sha256": "b2661a92919f640045bec861984328041d2d9ed36efb97099183512eacf3c517",
+      "bytes": 70323
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/export/authoring/mesh_review.py",
+      "sha256": "7e10b35f65b7f06208b799bf9a86991aedc56dd4664f056788d84e137b1b12b6",
+      "bytes": 2877
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/export/authoring/primary.vibe",
+      "sha256": "c8503c7c70281722b759c899eaad4c791d072bc925ecd27b5fedac509fdaf9db",
+      "bytes": 699449
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/export/authoring/prostate.vibe",
+      "sha256": "f9d916cdb6af683ef89dde82442d12d3b9a92958bb6f492835e8fb7aa5a76a2f",
+      "bytes": 73867
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/export/authoring/sections.vibe",
+      "sha256": "ef0a6d5b6b491a1246f4b90a39e2fe35ef8005e0c04e55d2869f31ca462affc4",
+      "bytes": 1652
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/export/authoring/semantics.py",
+      "sha256": "d5b80cadd8bb410c1828b5f747e7b54e626198b0d214b55b46da86b51243b6cb",
+      "bytes": 10359
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/export/authoring/vas-right.vibe",
+      "sha256": "12a591191221bef21730153e52becf7dadd1eb0a7acab784ace76816959ed1c7",
+      "bytes": 28737
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/export/authoring/vas.vibe",
+      "sha256": "2e7343f81436cf826961fc629c79c0d210569091f5cc0fd6574c41c0139fa62c",
+      "bytes": 28047
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/export/registered-sources/diagnostic.10d",
+      "sha256": "eedc3ca11e537d36ae6f3f67b4859bd78929777e532b79612a677e43205f6830",
+      "bytes": 1268352
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/export/registered-sources/diagnostic.sdfb",
+      "sha256": "d5b7ab6c8c7a864d06bff2b6db433f95c5354ea52d6c85aaa3291c5fa88722a6",
+      "bytes": 241984
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/export/registered-sources/junction-left.10d",
+      "sha256": "a7dd6a1995350dea5311c4d014677cc05a51485c94c7071b5e0ba0f8ae459835",
+      "bytes": 208256
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/export/registered-sources/junction-left.sdfb",
+      "sha256": "605a75993c442f948989c9eb40adb6e4e55ef8cf6b369a258d48374d5ad9088b",
+      "bytes": 127936
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/export/registered-sources/junction-right.10d",
+      "sha256": "d90988433546df3c0e609b809847960a9270d62240851958ebd0e2e0a3b856b0",
+      "bytes": 208256
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/export/registered-sources/junction-right.sdfb",
+      "sha256": "2fd02a2adb8f2b0a59aa3ccfc163852ff78b41e9664600f58eb2975a637ab0f3",
+      "bytes": 127936
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/export/registered-sources/prostate.10d",
+      "sha256": "a2488f14441b63faaa5cefe8908b95b3ccd537df8a154366bdf785acec665c13",
+      "bytes": 539904
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/export/registered-sources/prostate.sdfb",
+      "sha256": "454063970d850a07caa6efe5fc588e2999fef9fad7e7ea577ec867f3f5f608c0",
+      "bytes": 444736
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/export/registered-sources/vas-right.10d",
+      "sha256": "0e0705885bab08f91e690457e952140e6973ff877ba2f913e5fb802d12281343",
+      "bytes": 217408
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/export/registered-sources/vas-right.sdfb",
+      "sha256": "482e742b072be6a62de13afa2adfcbc014d8a0408885d8e1e3c17d3102c2ba66",
+      "bytes": 190144
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/export/registered-sources/vas.10d",
+      "sha256": "3d88426f3e2f0c00ea7120072bd77aabf3f7df897650c3ddfa39b90c0420c9de",
+      "bytes": 217408
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/export/registered-sources/vas.sdfb",
+      "sha256": "83434a33f47a9044bf5383b677b85b2d97de7d95c967d21ce2479ef7aa179b45",
+      "bytes": 190144
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/export/sections/axial-zonal-prostate-verumontanum-distal-urethral-cross-section.json",
+      "sha256": "18189e2e1deb282182b30cf920d85ccb5230da9b58b05044e7599b108390a9dd",
+      "bytes": 1366
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/export/sections/coronal-testes-epididymis-seminal-vesicles-transverse-left-vas.json",
+      "sha256": "193d9974c135ac22e473cacf47c0a52816c4ff21e80e25ee450a203eb060c600",
+      "bytes": 1357
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/export/diagnostics/axial-zonal-prostate-verumontanum.json",
+      "sha256": "3c3da0094919dbc6f034ae277230642fa1b9b02022811452f01dd5521ced90d5",
+      "bytes": 1350
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/export/diagnostics/coronal-testes-epididymis-seminal-vesicles.json",
+      "sha256": "c4b0d4ea0a3e9974e7bd64d680078e8cb6ff895bf71c8a6b290372751335a942",
+      "bytes": 1347
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/export/diagnostics/midsagittal-prostatic-urethra-ejaculatory-duct.json",
+      "sha256": "adb6276b828ba2b31457b595583994a4d671f11301b863fff05f164b6673e915",
+      "bytes": 1011
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/export/supplemental/coronal-testes-epididymis-seminal-vesicles-transverse-right-vas.json",
+      "sha256": "03fa01891b48ccb15db2a272f8b23429e6c442f58bf07b0121c5cee724082f24",
+      "bytes": 1357
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/export/semantics/authorship.n3",
+      "sha256": "5323707604b514177d4a56566ad89a19805eb5a6b4a3ccdaf657ca5a3e7b1fa7",
+      "bytes": 882
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/export/semantics/element.n3",
+      "sha256": "ab2b65e393053ef9f12847f7ae3741048ccb4f0f1e32789934f239dba1b97472",
+      "bytes": 77849
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/export/semantics/element.shacl.ttl",
+      "sha256": "c8d4155ed18f268c514f6c11d60c0506266d9fce0995c4cbd7ce1abe736aaf95",
+      "bytes": 695
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/export/semantics/element.shex",
+      "sha256": "b6a05a1022a2bc4e8d09767253c6274c81609a7830c38befeea5cec54d9fc7f7",
+      "bytes": 269
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/export/semantics/manifest.q42.yaml",
+      "sha256": "a48a6a44750408401892298539ae56e4e83144751360a509b9c7c26efb132b98",
+      "bytes": 924
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/export/semantics/native-geometry-readback.json",
+      "sha256": "18481e6707f7c0c596e0fc914bbbbe0d9d9b3cfd896a47c95aa478167ea74160",
+      "bytes": 41803
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/export/semantics/partonomy-rules.n3",
+      "sha256": "9497fdc08fe225a579801cdc4930dad27b68844a9f4466bc3b67db6c3b4e2d05",
+      "bytes": 273
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/export/semantics/semantic-readback.json",
+      "sha256": "997f5c66f5948047597d43ea09414d5ba9047031c157c92007d06bbee0d09715",
+      "bytes": 45568
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/repro-male-testes-prostate-r2/canonical/export/semantics/species.md",
+      "sha256": "da067376003b80cf922f8102a64c4234a5bbaeaf6be0eb6f6b50a583b4b5cab8",
+      "bytes": 299
+    }
+  ]
+}

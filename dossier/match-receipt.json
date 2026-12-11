@@ -1,0 +1,640 @@
+{
+  "schema": "grok.anatomy-match/v1",
+  "write_root": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2",
+  "handoff_bytes": 38411,
+  "handoff_sha256": "84cf029fe9360dbff61a0cb9a1eb36307eda29339a3ad900dc0ef9d7612e30b7",
+  "checked_at": "2026-11-30T00:13:35.048343+00:00",
+  "claimed": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\export\\male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2.10d",
+      "bytes": 1411840,
+      "sha256": "83f758b3298dfc7eb8af1faf552dbc33369474d1c1f18850304716fb1f977350",
+      "claimed": "83f758b3298dfc7eb8af1faf552dbc33369474d1c1f18850304716fb1f977350"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\export\\male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2.sdfb",
+      "bytes": 369856,
+      "sha256": "e3766f2120fa75e0ab6aad9caf84996164d52fc035133cde8c02fcd051ca0457",
+      "claimed": "e3766f2120fa75e0ab6aad9caf84996164d52fc035133cde8c02fcd051ca0457"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2.hmc",
+      "bytes": 15657022,
+      "sha256": "b4923c0ce2a026bede7b8a5e923c974cf62cedc0e3b79dcbb94016924273bcbf",
+      "claimed": "b4923c0ce2a026bede7b8a5e923c974cf62cedc0e3b79dcbb94016924273bcbf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\element.q42",
+      "bytes": 11225,
+      "sha256": "e5e52347574300e600f43299f4ff3a95312deac0fa121a091a935a7a67e450d5",
+      "claimed": "e5e52347574300e600f43299f4ff3a95312deac0fa121a091a935a7a67e450d5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2.q42",
+      "bytes": 11225,
+      "sha256": "9b98076045e58556241e29d37b97110da4975ef39e252388e9d077373ddeb842",
+      "claimed": "9b98076045e58556241e29d37b97110da4975ef39e252388e9d077373ddeb842"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\strict\\male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2.hmc",
+      "bytes": 15657022,
+      "sha256": "b4923c0ce2a026bede7b8a5e923c974cf62cedc0e3b79dcbb94016924273bcbf",
+      "claimed": "b4923c0ce2a026bede7b8a5e923c974cf62cedc0e3b79dcbb94016924273bcbf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\preview\\front-view-assumed.png",
+      "bytes": 265507,
+      "sha256": "2a168ced023be61598716250a034f97293c8d3a17f7f05dfc312f97846a63a88",
+      "claimed": "2a168ced023be61598716250a034f97293c8d3a17f7f05dfc312f97846a63a88"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\preview\\side-view-assumed.png",
+      "bytes": 206965,
+      "sha256": "72b40ff11f1dd38ff2ed886815997670f4df917a9bf6f73a0754fef960fcef66",
+      "claimed": "72b40ff11f1dd38ff2ed886815997670f4df917a9bf6f73a0754fef960fcef66"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\preview\\three-quarter-view-assumed.png",
+      "bytes": 300888,
+      "sha256": "43bdbfd184a2417989d3dc57f453c83220404bbaad6925f1ef6f18714997b6c3",
+      "claimed": "43bdbfd184a2417989d3dc57f453c83220404bbaad6925f1ef6f18714997b6c3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\native-geometry-readback.json",
+      "bytes": 41803,
+      "sha256": "18481e6707f7c0c596e0fc914bbbbe0d9d9b3cfd896a47c95aa478167ea74160",
+      "claimed": "18481e6707f7c0c596e0fc914bbbbe0d9d9b3cfd896a47c95aa478167ea74160"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\semantic-readback.json",
+      "bytes": 45568,
+      "sha256": "997f5c66f5948047597d43ea09414d5ba9047031c157c92007d06bbee0d09715",
+      "claimed": "997f5c66f5948047597d43ea09414d5ba9047031c157c92007d06bbee0d09715"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\native-model-validation.json",
+      "bytes": 7711,
+      "sha256": "68e223558d45191f64f1a8206c90e6c329f16c3a66f7633ce53e9c3c9a11f9cd",
+      "claimed": "68e223558d45191f64f1a8206c90e6c329f16c3a66f7633ce53e9c3c9a11f9cd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\native-output-verification.log",
+      "bytes": 3584,
+      "sha256": "5caa5494b53acdc2f76b8fb63da93235dba62fde6515348347fe1bd4fe8ce1a7",
+      "claimed": "5caa5494b53acdc2f76b8fb63da93235dba62fde6515348347fe1bd4fe8ce1a7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\native-strict.log",
+      "bytes": 445,
+      "sha256": "1045ec1960c8c135dc8a5be946826137eaead67c4f6632db018bac042666b5c0",
+      "claimed": "1045ec1960c8c135dc8a5be946826137eaead67c4f6632db018bac042666b5c0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\model-parameter-ledger.json",
+      "bytes": 1117,
+      "sha256": "406aec79eb98a8904e578095228accbb3aadb63dbc6e07b978e3e19d6e656312",
+      "claimed": "406aec79eb98a8904e578095228accbb3aadb63dbc6e07b978e3e19d6e656312"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\selection.json",
+      "bytes": 5840,
+      "sha256": "64c5e4767e10fa560849527da4b2278335e4a64805c0b07d8e7dea6addc116fe",
+      "claimed": "64c5e4767e10fa560849527da4b2278335e4a64805c0b07d8e7dea6addc116fe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\source.vibe",
+      "bytes": 3462,
+      "sha256": "dce3b098bf6e44ade98f0d4a1a63ed1d35baf18113689bca42020b245450c992",
+      "claimed": "dce3b098bf6e44ade98f0d4a1a63ed1d35baf18113689bca42020b245450c992"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\preview\\review-receipt.json",
+      "bytes": 3804,
+      "sha256": "13951c707aae6d5cd2057ce5a00b1f14afba5326abf777c12c795b280b977c6f",
+      "claimed": "13951c707aae6d5cd2057ce5a00b1f14afba5326abf777c12c795b280b977c6f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\repair-native-qa\\triangle-crossings.json",
+      "bytes": 375,
+      "sha256": "6f3e643fcc8872e1abed69ce87c7b8f284229cfeb9a4065c4d1157a96317fd34",
+      "claimed": "6f3e643fcc8872e1abed69ce87c7b8f284229cfeb9a4065c4d1157a96317fd34"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\regional-preflight-readback.json",
+      "bytes": 25723,
+      "sha256": "d9edd7fb98ea845b03b07c6b224300e4810f719aa58e538c6b90f7717becfb40",
+      "claimed": "d9edd7fb98ea845b03b07c6b224300e4810f719aa58e538c6b90f7717becfb40"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\export\\authoring\\author.py",
+      "bytes": 17331,
+      "sha256": "d0dacf1372f8f4f0bedda31eb6750cbed908710f83b85fd666e7a4defe64fad7",
+      "claimed": "d0dacf1372f8f4f0bedda31eb6750cbed908710f83b85fd666e7a4defe64fad7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\export\\authoring\\diagnostic.vibe",
+      "bytes": 686625,
+      "sha256": "d48b8af03d5f4084589c3346b80c4acebbacbd66144bf97d2396127e684d7fa5",
+      "claimed": "d48b8af03d5f4084589c3346b80c4acebbacbd66144bf97d2396127e684d7fa5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\export\\authoring\\finish.py",
+      "bytes": 22624,
+      "sha256": "6c459e3da45caa93529700ca01456e8210f516625304f113ca1011ac2e56d8f9",
+      "claimed": "6c459e3da45caa93529700ca01456e8210f516625304f113ca1011ac2e56d8f9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\export\\authoring\\junction-left.vibe",
+      "bytes": 68277,
+      "sha256": "bd32e1be77502822460e0cf04d3b16d6f6651e00f494f565476a1c3fc6b06945",
+      "claimed": "bd32e1be77502822460e0cf04d3b16d6f6651e00f494f565476a1c3fc6b06945"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\export\\authoring\\junction-right.vibe",
+      "bytes": 70323,
+      "sha256": "b2661a92919f640045bec861984328041d2d9ed36efb97099183512eacf3c517",
+      "claimed": "b2661a92919f640045bec861984328041d2d9ed36efb97099183512eacf3c517"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\export\\authoring\\mesh_review.py",
+      "bytes": 2877,
+      "sha256": "7e10b35f65b7f06208b799bf9a86991aedc56dd4664f056788d84e137b1b12b6",
+      "claimed": "7e10b35f65b7f06208b799bf9a86991aedc56dd4664f056788d84e137b1b12b6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\export\\authoring\\primary.vibe",
+      "bytes": 699449,
+      "sha256": "c8503c7c70281722b759c899eaad4c791d072bc925ecd27b5fedac509fdaf9db",
+      "claimed": "c8503c7c70281722b759c899eaad4c791d072bc925ecd27b5fedac509fdaf9db"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\export\\authoring\\prostate.vibe",
+      "bytes": 73867,
+      "sha256": "f9d916cdb6af683ef89dde82442d12d3b9a92958bb6f492835e8fb7aa5a76a2f",
+      "claimed": "f9d916cdb6af683ef89dde82442d12d3b9a92958bb6f492835e8fb7aa5a76a2f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\export\\authoring\\sections.vibe",
+      "bytes": 1652,
+      "sha256": "ef0a6d5b6b491a1246f4b90a39e2fe35ef8005e0c04e55d2869f31ca462affc4",
+      "claimed": "ef0a6d5b6b491a1246f4b90a39e2fe35ef8005e0c04e55d2869f31ca462affc4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\export\\authoring\\semantics.py",
+      "bytes": 10359,
+      "sha256": "d5b80cadd8bb410c1828b5f747e7b54e626198b0d214b55b46da86b51243b6cb",
+      "claimed": "d5b80cadd8bb410c1828b5f747e7b54e626198b0d214b55b46da86b51243b6cb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\export\\authoring\\vas-right.vibe",
+      "bytes": 28737,
+      "sha256": "12a591191221bef21730153e52becf7dadd1eb0a7acab784ace76816959ed1c7",
+      "claimed": "12a591191221bef21730153e52becf7dadd1eb0a7acab784ace76816959ed1c7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\export\\authoring\\vas.vibe",
+      "bytes": 28047,
+      "sha256": "2e7343f81436cf826961fc629c79c0d210569091f5cc0fd6574c41c0139fa62c",
+      "claimed": "2e7343f81436cf826961fc629c79c0d210569091f5cc0fd6574c41c0139fa62c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\export\\registered-sources\\diagnostic.10d",
+      "bytes": 1268352,
+      "sha256": "eedc3ca11e537d36ae6f3f67b4859bd78929777e532b79612a677e43205f6830",
+      "claimed": "eedc3ca11e537d36ae6f3f67b4859bd78929777e532b79612a677e43205f6830"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\export\\registered-sources\\diagnostic.sdfb",
+      "bytes": 241984,
+      "sha256": "d5b7ab6c8c7a864d06bff2b6db433f95c5354ea52d6c85aaa3291c5fa88722a6",
+      "claimed": "d5b7ab6c8c7a864d06bff2b6db433f95c5354ea52d6c85aaa3291c5fa88722a6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\export\\registered-sources\\junction-left.10d",
+      "bytes": 208256,
+      "sha256": "a7dd6a1995350dea5311c4d014677cc05a51485c94c7071b5e0ba0f8ae459835",
+      "claimed": "a7dd6a1995350dea5311c4d014677cc05a51485c94c7071b5e0ba0f8ae459835"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\export\\registered-sources\\junction-left.sdfb",
+      "bytes": 127936,
+      "sha256": "605a75993c442f948989c9eb40adb6e4e55ef8cf6b369a258d48374d5ad9088b",
+      "claimed": "605a75993c442f948989c9eb40adb6e4e55ef8cf6b369a258d48374d5ad9088b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\export\\registered-sources\\junction-right.10d",
+      "bytes": 208256,
+      "sha256": "d90988433546df3c0e609b809847960a9270d62240851958ebd0e2e0a3b856b0",
+      "claimed": "d90988433546df3c0e609b809847960a9270d62240851958ebd0e2e0a3b856b0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\export\\registered-sources\\junction-right.sdfb",
+      "bytes": 127936,
+      "sha256": "2fd02a2adb8f2b0a59aa3ccfc163852ff78b41e9664600f58eb2975a637ab0f3",
+      "claimed": "2fd02a2adb8f2b0a59aa3ccfc163852ff78b41e9664600f58eb2975a637ab0f3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\export\\registered-sources\\prostate.10d",
+      "bytes": 539904,
+      "sha256": "a2488f14441b63faaa5cefe8908b95b3ccd537df8a154366bdf785acec665c13",
+      "claimed": "a2488f14441b63faaa5cefe8908b95b3ccd537df8a154366bdf785acec665c13"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\export\\registered-sources\\prostate.sdfb",
+      "bytes": 444736,
+      "sha256": "454063970d850a07caa6efe5fc588e2999fef9fad7e7ea577ec867f3f5f608c0",
+      "claimed": "454063970d850a07caa6efe5fc588e2999fef9fad7e7ea577ec867f3f5f608c0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\export\\registered-sources\\vas-right.10d",
+      "bytes": 217408,
+      "sha256": "0e0705885bab08f91e690457e952140e6973ff877ba2f913e5fb802d12281343",
+      "claimed": "0e0705885bab08f91e690457e952140e6973ff877ba2f913e5fb802d12281343"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\export\\registered-sources\\vas-right.sdfb",
+      "bytes": 190144,
+      "sha256": "482e742b072be6a62de13afa2adfcbc014d8a0408885d8e1e3c17d3102c2ba66",
+      "claimed": "482e742b072be6a62de13afa2adfcbc014d8a0408885d8e1e3c17d3102c2ba66"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\export\\registered-sources\\vas.10d",
+      "bytes": 217408,
+      "sha256": "3d88426f3e2f0c00ea7120072bd77aabf3f7df897650c3ddfa39b90c0420c9de",
+      "claimed": "3d88426f3e2f0c00ea7120072bd77aabf3f7df897650c3ddfa39b90c0420c9de"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\export\\registered-sources\\vas.sdfb",
+      "bytes": 190144,
+      "sha256": "83434a33f47a9044bf5383b677b85b2d97de7d95c967d21ce2479ef7aa179b45",
+      "claimed": "83434a33f47a9044bf5383b677b85b2d97de7d95c967d21ce2479ef7aa179b45"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\export\\sections\\axial-zonal-prostate-verumontanum-distal-urethral-cross-section.json",
+      "bytes": 1366,
+      "sha256": "18189e2e1deb282182b30cf920d85ccb5230da9b58b05044e7599b108390a9dd",
+      "claimed": "18189e2e1deb282182b30cf920d85ccb5230da9b58b05044e7599b108390a9dd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\export\\sections\\coronal-testes-epididymis-seminal-vesicles-transverse-left-vas.json",
+      "bytes": 1357,
+      "sha256": "193d9974c135ac22e473cacf47c0a52816c4ff21e80e25ee450a203eb060c600",
+      "claimed": "193d9974c135ac22e473cacf47c0a52816c4ff21e80e25ee450a203eb060c600"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\export\\diagnostics\\axial-zonal-prostate-verumontanum.json",
+      "bytes": 1350,
+      "sha256": "3c3da0094919dbc6f034ae277230642fa1b9b02022811452f01dd5521ced90d5",
+      "claimed": "3c3da0094919dbc6f034ae277230642fa1b9b02022811452f01dd5521ced90d5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\export\\diagnostics\\coronal-testes-epididymis-seminal-vesicles.json",
+      "bytes": 1347,
+      "sha256": "c4b0d4ea0a3e9974e7bd64d680078e8cb6ff895bf71c8a6b290372751335a942",
+      "claimed": "c4b0d4ea0a3e9974e7bd64d680078e8cb6ff895bf71c8a6b290372751335a942"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\export\\diagnostics\\midsagittal-prostatic-urethra-ejaculatory-duct.json",
+      "bytes": 1011,
+      "sha256": "adb6276b828ba2b31457b595583994a4d671f11301b863fff05f164b6673e915",
+      "claimed": "adb6276b828ba2b31457b595583994a4d671f11301b863fff05f164b6673e915"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\export\\supplemental\\coronal-testes-epididymis-seminal-vesicles-transverse-right-vas.json",
+      "bytes": 1357,
+      "sha256": "03fa01891b48ccb15db2a272f8b23429e6c442f58bf07b0121c5cee724082f24",
+      "claimed": "03fa01891b48ccb15db2a272f8b23429e6c442f58bf07b0121c5cee724082f24"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\export\\semantics\\authorship.n3",
+      "bytes": 882,
+      "sha256": "5323707604b514177d4a56566ad89a19805eb5a6b4a3ccdaf657ca5a3e7b1fa7",
+      "claimed": "5323707604b514177d4a56566ad89a19805eb5a6b4a3ccdaf657ca5a3e7b1fa7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\export\\semantics\\element.n3",
+      "bytes": 77849,
+      "sha256": "ab2b65e393053ef9f12847f7ae3741048ccb4f0f1e32789934f239dba1b97472",
+      "claimed": "ab2b65e393053ef9f12847f7ae3741048ccb4f0f1e32789934f239dba1b97472"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\export\\semantics\\element.shacl.ttl",
+      "bytes": 695,
+      "sha256": "c8d4155ed18f268c514f6c11d60c0506266d9fce0995c4cbd7ce1abe736aaf95",
+      "claimed": "c8d4155ed18f268c514f6c11d60c0506266d9fce0995c4cbd7ce1abe736aaf95"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\export\\semantics\\element.shex",
+      "bytes": 269,
+      "sha256": "b6a05a1022a2bc4e8d09767253c6274c81609a7830c38befeea5cec54d9fc7f7",
+      "claimed": "b6a05a1022a2bc4e8d09767253c6274c81609a7830c38befeea5cec54d9fc7f7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\export\\semantics\\manifest.q42.yaml",
+      "bytes": 924,
+      "sha256": "a48a6a44750408401892298539ae56e4e83144751360a509b9c7c26efb132b98",
+      "claimed": "a48a6a44750408401892298539ae56e4e83144751360a509b9c7c26efb132b98"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\export\\semantics\\native-geometry-readback.json",
+      "bytes": 41803,
+      "sha256": "18481e6707f7c0c596e0fc914bbbbe0d9d9b3cfd896a47c95aa478167ea74160",
+      "claimed": "18481e6707f7c0c596e0fc914bbbbe0d9d9b3cfd896a47c95aa478167ea74160"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\export\\semantics\\partonomy-rules.n3",
+      "bytes": 273,
+      "sha256": "9497fdc08fe225a579801cdc4930dad27b68844a9f4466bc3b67db6c3b4e2d05",
+      "claimed": "9497fdc08fe225a579801cdc4930dad27b68844a9f4466bc3b67db6c3b4e2d05"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\export\\semantics\\semantic-readback.json",
+      "bytes": 45568,
+      "sha256": "997f5c66f5948047597d43ea09414d5ba9047031c157c92007d06bbee0d09715",
+      "claimed": "997f5c66f5948047597d43ea09414d5ba9047031c157c92007d06bbee0d09715"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\export\\semantics\\species.md",
+      "bytes": 299,
+      "sha256": "da067376003b80cf922f8102a64c4234a5bbaeaf6be0eb6f6b50a583b4b5cab8",
+      "claimed": "da067376003b80cf922f8102a64c4234a5bbaeaf6be0eb6f6b50a583b4b5cab8"
+    }
+  ],
+  "discovered": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\quick-local-cuts\\source-leaf.hmc",
+      "bytes": 826096,
+      "sha256": "90558b0c6715b51482fa02359427e7c0cf7ffef1a1581dc0e491d4c8990a2856"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\repair-native-cap-preflight\\source-leaf.hmc",
+      "bytes": 1015671,
+      "sha256": "140bfed0b7b9f0517f50d7d4d7814adede5ec005f86d3a21aeb46a6ed001a4ad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\selected-native\\diagnostic\\source-leaf.hmc",
+      "bytes": 2057874,
+      "sha256": "23976db0775c768f822f523fc16fa2fdcd35347bfa172655ee8588b8ebd933e5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\selected-native\\primary\\source-leaf.hmc",
+      "bytes": 2332468,
+      "sha256": "737b36e47ff137424eff2ebfc91de7a645de8c160c3e5cd0885a7792c497ec4e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\selected-native\\prostate\\source-leaf.hmc",
+      "bytes": 1078912,
+      "sha256": "7007f5528231558ea5426798aaad4464baaf88a18ffb8bbe8fb8e799b77760ec"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\selected-native\\vas\\source-leaf.hmc",
+      "bytes": 525928,
+      "sha256": "f5e54158cc774cc1ed691a079d7aee66b20a3fd794e6770d12a24b9fd2073c0b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\selected-native\\witness\\source-leaf.hmc",
+      "bytes": 1561860,
+      "sha256": "b9bc302e7a917bbbeecb79292e47189e77932b351be6c27a96908853aa25f78f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\repair-native\\diagnostic\\source-leaf.hmc",
+      "bytes": 2217617,
+      "sha256": "5c8aee1c03d02f6bb9460568d3560d0b6dcb9f405daf251ab60fa12b05193867"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\repair-native\\junction-left\\source-leaf.hmc",
+      "bytes": 419486,
+      "sha256": "299fdc9eb7d53bd5ca28f397d353d0a3358de1595515f3d5eb502b3de7ba1599"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\repair-native\\junction-right\\source-leaf.hmc",
+      "bytes": 423586,
+      "sha256": "c1aceb0f5b33b548187557f3186a86bd5b485e87df70a453e5b792a249ba10db"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\repair-native\\primary\\source-leaf.hmc",
+      "bytes": 2500402,
+      "sha256": "f63e6fe364feef5914eff752c97e53bc9e0dbd669f49e957e02d89a538d2319d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\repair-native\\prostate\\source-leaf.hmc",
+      "bytes": 1078915,
+      "sha256": "5040373f1c0bfa75f16f1c6cbd1691c4f71bcd0e4db39dbf50bd5af5d66c3a6d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\repair-native\\sections\\source-leaf.hmc",
+      "bytes": 2304079,
+      "sha256": "8aad6d308a3c1b4c292c23ebe6b00f0d0908e82bdc1bc0e67af20a14ac08c0cd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\repair-native\\vas\\source-leaf.hmc",
+      "bytes": 452205,
+      "sha256": "cec7961262c6353e3891ee3e9ea4e5ddfc5db0715ddc1c27a754b760e6f54c97"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\repair-native\\vas-right\\source-leaf.hmc",
+      "bytes": 456316,
+      "sha256": "0e97cdd8aecd22f54887ada0909a69f66f795a240abc1310e53afc3449637164"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\repair-native\\witness\\source-leaf.hmc",
+      "bytes": 1729795,
+      "sha256": "31bc8a6855a08e44911788b40937d6030b3ff60d51d5c051d6e5b1f6883ef8f5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\native\\witness\\source-leaf.hmc",
+      "bytes": 1561852,
+      "sha256": "4ecdcdcceb5174cf2916ef80ddd8722eab06f52d9b55a426d88b9e30432516cb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\repair-native-qa\\geometry-witness.10d",
+      "bytes": 1025152,
+      "sha256": "07eaa9d028cc182f1d6aff58f745ec6e424636db2c96f22a6ddd4637e2fd7a41"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\selected-native-qa\\geometry-witness.10d",
+      "bytes": 922496,
+      "sha256": "2ee46c4a0ce8d567e4181a640411636c7afcca8c5389658c3e86bb3ce65ccb88"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\selected-native\\witness\\export\\geometry-witness.10d",
+      "bytes": 922496,
+      "sha256": "2ee46c4a0ce8d567e4181a640411636c7afcca8c5389658c3e86bb3ce65ccb88"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\selected-native\\vas\\export\\vas.10d",
+      "bytes": 254272,
+      "sha256": "1312d9fae7f30eb08a4c6bddcd8b5bc45817ba84098f918e39a90084aded7320"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\selected-native\\prostate\\export\\prostate.10d",
+      "bytes": 539904,
+      "sha256": "faacab087a438e34093b1252902be522c5fa766b72b545a44089630f1d3c01b5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\selected-native\\primary\\export\\male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2.10d",
+      "bytes": 1306880,
+      "sha256": "913ac8fbfb21d284afab6e8282ab164484b9baf52802bf724d9f57582d537484"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\selected-native\\diagnostic\\export\\diagnostic.10d",
+      "bytes": 1170368,
+      "sha256": "fe32e25192f6f8399efe4f93c5e3ed980869ff807971f0e28dce1990fb71d55d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\repair-native\\witness\\export\\geometry-witness.10d",
+      "bytes": 1025152,
+      "sha256": "07eaa9d028cc182f1d6aff58f745ec6e424636db2c96f22a6ddd4637e2fd7a41"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\repair-native\\vas-right\\export\\vas-right.10d",
+      "bytes": 217408,
+      "sha256": "0e0705885bab08f91e690457e952140e6973ff877ba2f913e5fb802d12281343"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\repair-native\\vas\\export\\vas.10d",
+      "bytes": 217408,
+      "sha256": "3d88426f3e2f0c00ea7120072bd77aabf3f7df897650c3ddfa39b90c0420c9de"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\repair-native\\prostate\\export\\prostate.10d",
+      "bytes": 539904,
+      "sha256": "a2488f14441b63faaa5cefe8908b95b3ccd537df8a154366bdf785acec665c13"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\repair-native\\primary\\export\\male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2.10d",
+      "bytes": 1411840,
+      "sha256": "83f758b3298dfc7eb8af1faf552dbc33369474d1c1f18850304716fb1f977350"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\repair-native\\junction-right\\export\\junction-right.10d",
+      "bytes": 208256,
+      "sha256": "d90988433546df3c0e609b809847960a9270d62240851958ebd0e2e0a3b856b0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\repair-native\\junction-left\\export\\junction-left.10d",
+      "bytes": 208256,
+      "sha256": "a7dd6a1995350dea5311c4d014677cc05a51485c94c7071b5e0ba0f8ae459835"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\repair-native\\diagnostic\\export\\diagnostic.10d",
+      "bytes": 1268352,
+      "sha256": "eedc3ca11e537d36ae6f3f67b4859bd78929777e532b79612a677e43205f6830"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\native\\witness\\export\\geometry-witness.10d",
+      "bytes": 922496,
+      "sha256": "52299e13e588c985b7ed497ce56ebad9bf3fcf68ff56705f0a5b340448cfe3a4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\strict\\export\\male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2.10d",
+      "bytes": 1411840,
+      "sha256": "83f758b3298dfc7eb8af1faf552dbc33369474d1c1f18850304716fb1f977350"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\strict\\export\\registered-sources\\diagnostic.10d",
+      "bytes": 1268352,
+      "sha256": "eedc3ca11e537d36ae6f3f67b4859bd78929777e532b79612a677e43205f6830"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\strict\\export\\registered-sources\\junction-left.10d",
+      "bytes": 208256,
+      "sha256": "a7dd6a1995350dea5311c4d014677cc05a51485c94c7071b5e0ba0f8ae459835"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\strict\\export\\registered-sources\\junction-right.10d",
+      "bytes": 208256,
+      "sha256": "d90988433546df3c0e609b809847960a9270d62240851958ebd0e2e0a3b856b0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\strict\\export\\registered-sources\\prostate.10d",
+      "bytes": 539904,
+      "sha256": "a2488f14441b63faaa5cefe8908b95b3ccd537df8a154366bdf785acec665c13"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\strict\\export\\registered-sources\\vas-right.10d",
+      "bytes": 217408,
+      "sha256": "0e0705885bab08f91e690457e952140e6973ff877ba2f913e5fb802d12281343"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\strict\\export\\registered-sources\\vas.10d",
+      "bytes": 217408,
+      "sha256": "3d88426f3e2f0c00ea7120072bd77aabf3f7df897650c3ddfa39b90c0420c9de"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\scratch-preliminary-ontology-coverage\\element.q42",
+      "bytes": 9919,
+      "sha256": "91aae6c852e05d8acfa594f378ededbcc79546a7cc9f3d227cf0bf08f881ce16"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\scratch-preliminary-ontology-coverage\\male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2.q42",
+      "bytes": 9919,
+      "sha256": "0c148c6c9592f3a6fadf784c038a6030e796854e92eca5945e187b982fdb6729"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\export\\element.q42",
+      "bytes": 11225,
+      "sha256": "e5e52347574300e600f43299f4ff3a95312deac0fa121a091a935a7a67e450d5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\export\\male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2.q42",
+      "bytes": 11225,
+      "sha256": "9b98076045e58556241e29d37b97110da4975ef39e252388e9d077373ddeb842"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\strict\\export\\element.q42",
+      "bytes": 11225,
+      "sha256": "e5e52347574300e600f43299f4ff3a95312deac0fa121a091a935a7a67e450d5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\strict\\export\\male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2.q42",
+      "bytes": 11225,
+      "sha256": "9b98076045e58556241e29d37b97110da4975ef39e252388e9d077373ddeb842"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\repair-native\\sections\\export\\diagnostics\\midsagittal-prostatic-urethra-ejaculatory-duct.json",
+      "bytes": 1011,
+      "sha256": "adb6276b828ba2b31457b595583994a4d671f11301b863fff05f164b6673e915"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\strict\\export\\diagnostics\\midsagittal-prostatic-urethra-ejaculatory-duct.json",
+      "bytes": 1011,
+      "sha256": "adb6276b828ba2b31457b595583994a4d671f11301b863fff05f164b6673e915"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\repair-native\\sections\\export\\diagnostics\\coronal-testes-epididymis-seminal-vesicles.json",
+      "bytes": 1347,
+      "sha256": "c4b0d4ea0a3e9974e7bd64d680078e8cb6ff895bf71c8a6b290372751335a942"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\repair-native\\sections\\export\\sections\\coronal-testes-epididymis-seminal-vesicles-transverse-left-vas.json",
+      "bytes": 1357,
+      "sha256": "193d9974c135ac22e473cacf47c0a52816c4ff21e80e25ee450a203eb060c600"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\repair-native\\sections\\export\\supplemental\\coronal-testes-epididymis-seminal-vesicles-transverse-right-vas.json",
+      "bytes": 1357,
+      "sha256": "03fa01891b48ccb15db2a272f8b23429e6c442f58bf07b0121c5cee724082f24"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\strict\\export\\diagnostics\\coronal-testes-epididymis-seminal-vesicles.json",
+      "bytes": 1347,
+      "sha256": "c4b0d4ea0a3e9974e7bd64d680078e8cb6ff895bf71c8a6b290372751335a942"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\strict\\export\\sections\\coronal-testes-epididymis-seminal-vesicles-transverse-left-vas.json",
+      "bytes": 1357,
+      "sha256": "193d9974c135ac22e473cacf47c0a52816c4ff21e80e25ee450a203eb060c600"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2\\canonical\\strict\\export\\supplemental\\coronal-testes-epididymis-seminal-vesicles-transverse-right-vas.json",
+      "bytes": 1357,
+      "sha256": "03fa01891b48ccb15db2a272f8b23429e6c442f58bf07b0121c5cee724082f24"
+    }
+  ],
+  "mismatches": [],
+  "verdict": "MATCH",
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+}

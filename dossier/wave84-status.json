@@ -1,0 +1,9 @@
+{
+  "job": "REPRO-MALE",
+  "assetId": "urn:qualia:anatomy:medical-atlas:reproductive:adult-reference:male-bilateral-testes-epididymis-ductus-deferens-seminal-vesicles-zonal-prostate-and-bulbourethral-glands-skl2:r2",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "Representative male reproductive chart with bilateral solid testes and paired epididymis, ascending/ampullary vasa, seminal vesicular ducts, separate ejaculatory ostia and a shared prostatic urethra. Prostatic tissue, registered regional zones and paired bulbourethral glands remain intact.",
+  "openScope": "Microscopic testicular ducts, complete histologic and physiologic zonation, seminal secretory arborization, vascular perfusion, excretory flow, clinical calibration and live visitor acceptance remain open. The superior vesicular and epididymal starting rims are finite dissection bounds.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave74\\repro-male-testes-prostate-r2"
+}
